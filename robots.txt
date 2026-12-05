@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://centreveterinaricabelldangels.vilanovailageltru.info/sitemap.xml
+Sitemap: https://centre-veterinari-cabell-d-angels.vilanovailageltru.info/sitemap.xml
